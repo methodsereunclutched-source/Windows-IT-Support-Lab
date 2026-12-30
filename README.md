@@ -154,3 +154,19 @@ All scenarios, incidents and results are educational simulations unless explicit
 
 **Author:** Ayodeji Ojo  
 **GitHub:** https://github.com/methodsereunclutched-source
+
+
+## Advanced project: Active Directory & Group Policy Administration Lab
+
+A new isolated two-VM lab is included to demonstrate Windows Server AD DS, DNS, OU architecture, role-based security groups, test-user provisioning, Group Policy, Windows 11 domain joining, troubleshooting and audit evidence.
+
+**Lab status:** Design, scripts and simulated evidence published. Live Windows VM execution and validation are pending.
+
+- [Active Directory & GPO lab guide](active-directory-gpo-lab/README.md)
+- [PowerShell lab scripts](active-directory-gpo-lab/powershell/)
+- [Troubleshooting guide](active-directory-gpo-lab/docs/troubleshooting-guide.md)
+- [Security and governance considerations](active-directory-gpo-lab/docs/security-and-governance.md)
+- [Validation record template](active-directory-gpo-lab/templates/validation-record.md)
+- [Simulated evidence disclaimer and examples](active-directory-gpo-lab/evidence/simulated/README.md)
+
+The simulated outputs are illustrative only and must not be represented as live test results. Replace them with sanitised captures from your own isolated Windows Server and Windows 11 VMs.
